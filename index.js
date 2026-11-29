@@ -37,3 +37,45 @@ arr.forEach((item) => {
 arr.map((item) => {
     console.log(item);
 })
+
+
+
+console.log(typeof null);
+
+console.log(1);
+setTimeout(() => console.log(2), 0);
+Promise.resolve().then(() => console.log(3));
+console.log(4);
+
+
+for (var i = 0; i < 3; i++) {
+  setTimeout(() => console.log(i), 0);
+};
+
+console.log([10, 1, 3].sort());
+
+console.log(0.1 + 0.2 === 0.3);
+
+const text = "learn javascript daily";
+console.log(text.toUpperCase());
+
+const word = "hello";
+console.log(word.split("").reverse().join(""));
+
+const nested = [1, [2, 3], [4, [5, 6]]];
+console.log(nested.flat(Infinity));
+
+const nums = [40, 100, 1, 5, 25];
+console.log(nums.sort((a,b) => a-b));
+console.log(nums.sort((b,a) => a-b));
+
+const people = [{ name: "Zoya", age: 22 }, { name: "Amit", age: 30 }, { name: "Neha", age: 19 }];
+people.sort((a,b) => {
+    return a.name.localeCompare(b.name) || a.age - b.age;
+});
+console.log(people);
+
+
+
+
+ 
