@@ -110,3 +110,14 @@ const result = students.reduce((acc,student) => {
 
 
 console.log(result);
+
+
+
+const prices = { apple: 100, banana: 40, mango: 150 };
+// Return a new object with every price increased by 10%
+const updatedPrices = Object.fromEntries(Object.entries(prices).map(([key,value]) => {
+  return [key, value + (value * 10)/100];
+})
+
+);
+console.log(updatedPrices);
