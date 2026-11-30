@@ -78,4 +78,35 @@ console.log(people);
 
 
 
- 
+// 2
+
+const orders = [
+    { id: 1, status: "paid", amount: 500 },
+    { id: 2, status: "pending", amount: 300 },
+    { id: 3, status: "paid", amount: 700 },
+];
+
+const Total = orders.filter(order => order.status === "paid")
+.reduce((sum, order) => {return sum + order.amount;},0);
+console.log(Total);
+
+
+const students = [
+  { name: "A", grade: "X" },
+  { name: "B", grade: "Y" },
+  { name: "C", grade: "X" },
+];
+// Return: { X: ["A", "C"], Y: ["B"] }
+
+const result = students.reduce((acc,student) => {
+      if(!acc[student.grade]){
+         acc[student.grade] = [];
+      }
+
+      acc[student.grade].push(student.name);
+
+    return acc;
+}, {});
+
+
+console.log(result);
